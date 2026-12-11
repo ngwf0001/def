@@ -1,5 +1,9 @@
 afdfafa
 1234456
 Some changes
+HEAD
 
 ddddddd
+=======
+another test
+
